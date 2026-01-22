@@ -1,4 +1,4 @@
-📊 Modelo Entidad–Relación (explicación)
+# Modelo Entidad–Relación (explicación)
 
 La base de datos está diseñada para gestionar usuarios de un taller mecánico, sus vehículos, los servicios ofrecidos y las citas solicitadas.
 
@@ -14,8 +14,8 @@ Los servicios son gestionados por el administrador.
 
 
 
-🗂️ Tablas de la base de datos
-🔐 Tabla: Roles
+# Tablas de la base de datos
+## Tabla: Roles
 
 Define los distintos roles del sistema (Admin, Cliente).
 
@@ -25,7 +25,7 @@ Nombre – Nombre del rol
 
 
 
-👤 Tabla: Usuarios
+## Tabla: Usuarios
 
 Almacena la información de los usuarios registrados.
 
@@ -45,7 +45,7 @@ Fecha de actualización – Última modificación
 
 
 
-🚗 Tabla: Vehículos
+## Tabla: Vehículos
 
 Guarda los vehículos asociados a cada usuario.
 
@@ -63,7 +63,7 @@ Año – Año de fabricación
 
 
 
-🛠️ Tabla: Servicios
+## Tabla: Servicios
 
 Contiene los servicios ofrecidos por el taller.
 
@@ -79,7 +79,7 @@ Duración – Duración estimada en minutos
 
 
 
-📅 Tabla: Citas
+## Tabla: Citas
 
 Registra las citas solicitadas por los clientes.
 
@@ -97,7 +97,7 @@ Notas – Observaciones adicionales
 
 
 
-🔗 Relaciones entre tablas (para explicarlo fácil)
+# Relaciones entre tablas (para explicarlo fácil)
 
 Rol (1) —— (N) Usuario
 
