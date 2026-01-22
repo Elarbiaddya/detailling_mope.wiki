@@ -89,6 +89,8 @@ Registra las citas solicitadas por los clientes.
 
 * Servicio ID – Servicio solicitado
 
+* Usuario ID – Usuario asociado a la cita
+
 * Fecha de la cita – Fecha y hora de la cita
 
 * Estado – Estado de la cita (pendiente, confirmada, cancelada, finalizada)
@@ -103,6 +105,10 @@ Rol (1) —— (N) Usuario
 
 Usuario (1) —— (N) Vehículo
 
-Vehículo (1) —— (N) Cita
+Usuario (1) —— (N) Cita
 
 Servicio (1) —— (N) Cita
+
+Vehiculo (1) —— (N) Cita
+
+
