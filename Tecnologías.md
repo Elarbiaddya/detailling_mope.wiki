@@ -1,0 +1,4 @@
+* Figma
+* React
+* Css
+* Laravel
