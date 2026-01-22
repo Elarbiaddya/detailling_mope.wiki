@@ -1,42 +1,96 @@
+📊 Modelo Entidad–Relación (explicación)
 
-roles (
-  id INT PK
-  name VARCHAR(50)
-)
+La base de datos está diseñada para gestionar usuarios de un taller mecánico, sus vehículos, los servicios ofrecidos y las citas solicitadas.
 
-users (
-  id INT PK
-  name VARCHAR(100)
-  email VARCHAR(100) UNIQUE
-  password VARCHAR(255)
-  role_id INT FK
-  created_at
-  updated_at
-)
+Un usuario tiene un rol.
 
-vehicles (
-  id INT PK
-  user_id INT FK
-  brand VARCHAR(50)
-  model VARCHAR(50)
-  license_plate VARCHAR(20)
-  year INT
-)
+Un usuario puede tener uno o varios vehículos.
 
-services (
-  id INT PK
-  name VARCHAR(100)
-  description TEXT
-  price DECIMAL(8,2)
-  duration INT
-)
+Un vehículo puede tener varias citas.
 
-appointments (
-  id INT PK
-  vehicle_id INT FK
-  service_id INT FK
-  appointment_date DATETIME
-  status VARCHAR(30)
-  notes TEXT
-) 
+Cada cita está asociada a un servicio.
 
+Los servicios son gestionados por el administrador.
+
+🗂️ Tablas de la base de datos
+🔐 Tabla: Roles
+
+Define los distintos roles del sistema (Admin, Cliente).
+
+ID – Identificador del rol
+
+Nombre – Nombre del rol
+
+👤 Tabla: Usuarios
+
+Almacena la información de los usuarios registrados.
+
+ID – Identificador del usuario
+
+Nombre – Nombre del usuario
+
+Email – Correo electrónico (único)
+
+Contraseña – Contraseña cifrada
+
+Rol ID – Rol asignado al usuario
+
+Fecha de creación – Fecha de alta del usuario
+
+Fecha de actualización – Última modificación
+
+🚗 Tabla: Vehículos
+
+Guarda los vehículos asociados a cada usuario.
+
+ID – Identificador del vehículo
+
+Usuario ID – Usuario propietario del vehículo
+
+Marca – Marca del vehículo
+
+Modelo – Modelo del vehículo
+
+Matrícula – Matrícula del vehículo
+
+Año – Año de fabricación
+
+🛠️ Tabla: Servicios
+
+Contiene los servicios ofrecidos por el taller.
+
+ID – Identificador del servicio
+
+Nombre – Nombre del servicio
+
+Descripción – Descripción del servicio
+
+Precio – Precio del servicio
+
+Duración – Duración estimada en minutos
+
+📅 Tabla: Citas
+
+Registra las citas solicitadas por los clientes.
+
+ID – Identificador de la cita
+
+Vehículo ID – Vehículo asociado a la cita
+
+Servicio ID – Servicio solicitado
+
+Fecha de la cita – Fecha y hora de la cita
+
+Estado – Estado de la cita (pendiente, confirmada, cancelada, finalizada)
+
+Notas – Observaciones adicionales
+
+🔗 Relaciones entre tablas (para explicarlo fácil)
+
+Rol (1) —— (N) Usuario
+
+Usuario (1) —— (N) Vehículo
+
+Vehículo (1) —— (N) Cita
+
+Servicio (1) —— (N) Cita
