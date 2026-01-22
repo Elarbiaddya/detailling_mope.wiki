@@ -6,9 +6,9 @@ Un usuario tiene un rol.
 
 Un usuario puede tener uno o varios vehículos.
 
-Un vehículo puede tener varias citas.
+Un usuario puede tener varias citas.
 
-Cada cita está asociada a un servicio.
+Cada cita está asociada a un servicio normalmente pero también puede ser una cita sin servicio.
 
 Los servicios son gestionados por el administrador.
 
