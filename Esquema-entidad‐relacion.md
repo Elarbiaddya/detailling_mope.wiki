@@ -19,9 +19,9 @@ Los servicios son gestionados por el administrador.
 
 Define los distintos roles del sistema (Admin, Cliente).
 
-ID – Identificador del rol
+* ID – Identificador del rol
 
-Nombre – Nombre del rol
+* Nombre – Nombre del rol
 
 
 
@@ -29,19 +29,19 @@ Nombre – Nombre del rol
 
 Almacena la información de los usuarios registrados.
 
-ID – Identificador del usuario
+* ID – Identificador del usuario
 
-Nombre – Nombre del usuario
+* Nombre – Nombre del usuario
 
-Email – Correo electrónico (único)
+* Email – Correo electrónico (único)
 
-Contraseña – Contraseña cifrada
+* Contraseña – Contraseña cifrada
 
-Rol ID – Rol asignado al usuario
+* Rol ID – Rol asignado al usuario
 
-Fecha de creación – Fecha de alta del usuario
+* Fecha de creación – Fecha de alta del usuario
 
-Fecha de actualización – Última modificación
+* Fecha de actualización – Última modificación
 
 
 
@@ -49,17 +49,17 @@ Fecha de actualización – Última modificación
 
 Guarda los vehículos asociados a cada usuario.
 
-ID – Identificador del vehículo
+* ID – Identificador del vehículo
 
-Usuario ID – Usuario propietario del vehículo
+* Usuario ID – Usuario propietario del vehículo
 
-Marca – Marca del vehículo
+* Marca – Marca del vehículo
 
-Modelo – Modelo del vehículo
+* Modelo – Modelo del vehículo
 
-Matrícula – Matrícula del vehículo
+* Matrícula – Matrícula del vehículo
 
-Año – Año de fabricación
+* Año – Año de fabricación
 
 
 
@@ -67,15 +67,15 @@ Año – Año de fabricación
 
 Contiene los servicios ofrecidos por el taller.
 
-ID – Identificador del servicio
+* ID – Identificador del servicio
 
-Nombre – Nombre del servicio
+* Nombre – Nombre del servicio
 
-Descripción – Descripción del servicio
+* Descripción – Descripción del servicio
 
-Precio – Precio del servicio
+* Precio – Precio del servicio
 
-Duración – Duración estimada en minutos
+* Duración – Duración estimada en minutos
 
 
 
@@ -83,17 +83,17 @@ Duración – Duración estimada en minutos
 
 Registra las citas solicitadas por los clientes.
 
-ID – Identificador de la cita
+* ID – Identificador de la cita
 
-Vehículo ID – Vehículo asociado a la cita
+* Vehículo ID – Vehículo asociado a la cita
 
-Servicio ID – Servicio solicitado
+* Servicio ID – Servicio solicitado
 
-Fecha de la cita – Fecha y hora de la cita
+* Fecha de la cita – Fecha y hora de la cita
 
-Estado – Estado de la cita (pendiente, confirmada, cancelada, finalizada)
+* Estado – Estado de la cita (pendiente, confirmada, cancelada, finalizada)
 
-Notas – Observaciones adicionales
+* Notas – Observaciones adicionales
 
 
 
