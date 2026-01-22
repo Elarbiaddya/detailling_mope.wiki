@@ -12,6 +12,8 @@ Cada cita está asociada a un servicio.
 
 Los servicios son gestionados por el administrador.
 
+
+
 🗂️ Tablas de la base de datos
 🔐 Tabla: Roles
 
@@ -20,6 +22,8 @@ Define los distintos roles del sistema (Admin, Cliente).
 ID – Identificador del rol
 
 Nombre – Nombre del rol
+
+
 
 👤 Tabla: Usuarios
 
@@ -39,6 +43,8 @@ Fecha de creación – Fecha de alta del usuario
 
 Fecha de actualización – Última modificación
 
+
+
 🚗 Tabla: Vehículos
 
 Guarda los vehículos asociados a cada usuario.
@@ -55,6 +61,8 @@ Matrícula – Matrícula del vehículo
 
 Año – Año de fabricación
 
+
+
 🛠️ Tabla: Servicios
 
 Contiene los servicios ofrecidos por el taller.
@@ -68,6 +76,8 @@ Descripción – Descripción del servicio
 Precio – Precio del servicio
 
 Duración – Duración estimada en minutos
+
+
 
 📅 Tabla: Citas
 
@@ -84,6 +94,8 @@ Fecha de la cita – Fecha y hora de la cita
 Estado – Estado de la cita (pendiente, confirmada, cancelada, finalizada)
 
 Notas – Observaciones adicionales
+
+
 
 🔗 Relaciones entre tablas (para explicarlo fácil)
 
