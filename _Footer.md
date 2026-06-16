@@ -1,55 +1,46 @@
-# Home
+# 🚗 Detailing Mope
 
-# 🚗 Detailing Mope — Plataforma de Gestión de Servicios de Detailing
+## Plataforma de gestión de servicios de detailing
 
-Detailing Mope es una aplicación web desarrollada como Proyecto Final de DAW que permite gestionar servicios de detailing y cuidado estético del automóvil.
+Detailing Mope es una aplicación web desarrollada como Proyecto Final del ciclo formativo de Desarrollo de Aplicaciones Web (DAW).
 
-La plataforma permite a los usuarios consultar servicios, solicitar citas y gestionar su historial de reservas, mientras que los administradores pueden gestionar usuarios, servicios y citas desde un panel de administración.
+La aplicación permite gestionar los servicios de un centro de detailing y estética del automóvil, ofreciendo a los clientes la posibilidad de consultar servicios, solicitar citas y gestionar sus reservas de forma sencilla.
 
----
-
-# 🎯 Objetivos del Proyecto
-
-El objetivo principal es digitalizar la gestión de un negocio de detailing mediante una aplicación web moderna que permita:
-
-* Mostrar los servicios disponibles.
-* Gestionar citas de forma online.
-* Facilitar la administración del negocio.
-* Mejorar la experiencia de los clientes.
-* Aplicar autenticación y control de acceso por roles.
+Además, incorpora un panel de administración desde el que se pueden gestionar usuarios, servicios y citas.
 
 ---
 
-# 🗺️ Mapa de la Documentación
+# 🎯 Objetivos
 
-## 🚀 Sobre el Proyecto
+* Digitalizar la gestión de un negocio de detailing.
+* Facilitar la reserva de citas online.
+* Mejorar la organización de los servicios ofrecidos.
+* Permitir la administración centralizada del negocio.
+* Aplicar autenticación y control de acceso mediante roles.
 
-* Presentación del Proyecto
-* Funcionalidades
+---
 
-## ⚙️ Documentación Técnica
+# 📚 Índice de la documentación
 
-* Tecnologías Frontend
-* Tecnologías Backend
-* Arquitectura Frontend
-* Arquitectura Backend
-* Escalabilidad y Reutilización
-* Funcionalidades Técnicas
+## 1. Presentación del Proyecto
 
-## 🗄️ Base de Datos
+Descripción general, objetivos y motivación del proyecto.
 
-* Modelo Entidad-Relación
+## 2. Funcionalidades
 
-## 🌐 Despliegue
+Descripción de todas las funcionalidades implementadas para usuarios y administradores.
 
-* Infraestructura AWS
-* Despliegue Frontend en Vercel
+## 3. Arquitectura
 
-## 📹 Recursos
+Explicación de la arquitectura frontend, backend y base de datos.
 
-* Vídeo demostración
-* Prototipo Figma
-* Aplicación desplegada
+## 4. Modelo Entidad-Relación
+
+Diseño de la base de datos y relaciones entre entidades.
+
+## 5. Documentación Técnica
+
+Tecnologías utilizadas, estructura de carpetas, autenticación, consumo de API y decisiones técnicas adoptadas.
 
 ---
 
@@ -57,4 +48,5 @@ El objetivo principal es digitalizar la gestión de un negocio de detailing medi
 
 Elarbi Addya Daoui
 
-Proyecto Final de Desarrollo de Aplicaciones Web (DAW).
+Proyecto Final de Desarrollo de Aplicaciones Web (DAW)
+
