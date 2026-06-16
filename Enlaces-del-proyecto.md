@@ -10,7 +10,7 @@ https://detailling-mope.vercel.app/
 
 ## Prototipo Figma
 
-Pendiente de añadir.
+https://www.figma.com/design/tScATesEvhXImgvXGd61WN/detailling_mope?node-id=0-1&t=ZXHnB5EiwMlTed0T-1
 
 ---
 
