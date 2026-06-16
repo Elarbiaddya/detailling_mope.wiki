@@ -1,36 +1,56 @@
-# Home
+# 🚗 Detailing Mope
+
+![Logo Detailing Mope](https://github.com/Elarbiaddya/detailling_mope/blob/main/frontend/public/logo.png)
+
+## Plataforma de gestión de servicios de detailing
 
 Detailing Mope es una aplicación web desarrollada como Proyecto Final de DAW.
 
-La aplicación permite a los clientes consultar los servicios de detailing disponibles, solicitar citas online y consultar el historial de sus reservas.
+La aplicación permite a los clientes consultar los servicios disponibles, solicitar citas online y gestionar sus reservas de forma sencilla.
 
 Además, dispone de un panel de administración desde el que se pueden gestionar usuarios, servicios y citas.
 
-El objetivo principal del proyecto es facilitar la gestión de un centro de detailing mediante una plataforma accesible desde cualquier dispositivo.
+---
 
-# Apartados de la documentación
+# 🎯 Objetivos del proyecto
+
+Los principales objetivos del proyecto son:
+
+* Digitalizar la gestión de un centro de detailing.
+* Facilitar la reserva de citas online.
+* Mejorar la organización de los servicios ofrecidos.
+* Permitir la gestión de usuarios y servicios.
+* Aplicar autenticación y control de acceso mediante roles.
+
+---
+
+# 📚 Apartados de la documentación
 
 ## 1. Presentación del Proyecto
 
-Explicación general del proyecto, objetivos y público al que va dirigido.
+Explicación general del proyecto, objetivos y motivación.
 
 ## 2. Funcionalidades
 
-Descripción de todas las funcionalidades implementadas para usuarios anónimos, clientes y administradores.
+Descripción de todas las funcionalidades implementadas para clientes y administradores.
 
 ## 3. Arquitectura
 
-Explicación de cómo está organizado el frontend, backend y la base de datos.
+Explicación de la arquitectura del frontend, backend y base de datos.
 
 ## 4. Modelo Entidad-Relación
 
-Descripción de las tablas de la base de datos y de las relaciones existentes entre ellas.
+Descripción de las tablas de la base de datos y sus relaciones.
 
 ## 5. Documentación Técnica
 
-Explicación de las tecnologías utilizadas, estructura de carpetas y funcionalidades técnicas implementadas.
+Explicación de las tecnologías utilizadas y de las decisiones técnicas tomadas durante el desarrollo.
 
-# Autor
+---
+
+# 👨‍💻 Autor
 
 Elarbi Addya Daoui
+
+Proyecto Final de Desarrollo de Aplicaciones Web (DAW)
 
