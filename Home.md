@@ -1,6 +1,6 @@
 # 🚗 Detailing Mope
 
-![Logo Detailing Mope](https://github.com/Elarbiaddya/detailling_mope/blob/main/frontend/public/logo.png)
+<img src="https://github.com/Elarbiaddya/detailling_mope/blob/main/frontend/public/logo.png?raw=true" width="150">
 
 ## Plataforma de gestión de servicios de detailing
 
