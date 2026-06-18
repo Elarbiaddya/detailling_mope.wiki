@@ -16,4 +16,4 @@ https://www.figma.com/design/tScATesEvhXImgvXGd61WN/detailling_mope?node-id=0-1&
 
 ## Vídeo demostración
 
-Pendiente de añadir.
+https://youtu.be/5LeGlXCM8FY?si=uVn-yHjlWjqJyGBC
